@@ -1,0 +1,6 @@
+[project]
+name = "ep01-what-is-mcp"
+version = "0.1.0"
+description = "A real, no-API-key weather MCP server + a customizable boilerplate template — sample for 'What is MCP?'"
+requires-python = ">=3.10"
+dependencies = ["mcp>=1.2"]
